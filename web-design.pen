@@ -1,0 +1,1338 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "EzSU3",
+      "x": 0,
+      "y": 0,
+      "name": "美食推荐网站",
+      "width": 1440,
+      "height": 1080,
+      "fill": "#87CEEB",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "dICOO",
+          "x": 0,
+          "y": 0,
+          "name": "SceneBackground",
+          "width": 1440,
+          "height": 1080,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773488943794.png",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "bYfg6",
+          "x": 420,
+          "y": 190,
+          "name": "RouletteModal",
+          "width": 600,
+          "height": 700,
+          "fill": "#FFFFFFCC",
+          "cornerRadius": 32,
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 40,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "QOYdC",
+              "name": "rouletteTitle",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "S8j6k",
+                  "name": "titleEmoji",
+                  "content": "🎰",
+                  "fontFamily": "Inter",
+                  "fontSize": 64,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "p8F8q",
+                  "name": "titleText",
+                  "fill": "#FF6B9D",
+                  "content": "今天吃什么？",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 36,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "ExSP3",
+                  "name": "titleDesc",
+                  "fill": "#666666",
+                  "content": "让转盘帮你决定吧~",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Lt3uP",
+              "name": "wheelContainer",
+              "width": 320,
+              "height": 320,
+              "fill": "#FFE5F0",
+              "cornerRadius": 160,
+              "layout": "vertical",
+              "gap": 16,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Hbq1O",
+                  "name": "wheelEmoji",
+                  "content": "🍜",
+                  "fontFamily": "Inter",
+                  "fontSize": 80,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "B0kCf",
+                  "name": "wheelName",
+                  "fill": "#FF6B9D",
+                  "content": "川味轩",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "UiJzk",
+                  "name": "wheelDesc",
+                  "fill": "#666666",
+                  "content": "正宗川菜 · 麻辣鲜香",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CLFLD",
+              "name": "spinButton",
+              "height": 64,
+              "fill": "#FFD93D",
+              "cornerRadius": 32,
+              "gap": 12,
+              "padding": [
+                20,
+                48
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "InpLZ",
+                  "name": "spinIcon",
+                  "content": "🎲",
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "imB3P",
+                  "name": "spinText",
+                  "fill": "#333333",
+                  "content": "转一转",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yVcC9",
+              "name": "switchButtons",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "niLpq",
+                  "name": "foodBtn",
+                  "height": 48,
+                  "fill": "#FF6B9D",
+                  "cornerRadius": 24,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sMKn9",
+                      "name": "foodIcon",
+                      "content": "🍱",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Gz1lo",
+                      "name": "foodText",
+                      "fill": "#FFFFFF",
+                      "content": "美食",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PehPj",
+                  "name": "drinkBtn",
+                  "height": 48,
+                  "fill": "#E0E0E0",
+                  "cornerRadius": 24,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "9tNhZ",
+                      "name": "drinkIcon",
+                      "content": "🧋",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iCnIn",
+                      "name": "drinkText",
+                      "fill": "#666666",
+                      "content": "饮料",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ozxKt",
+              "name": "switchButtons",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "lTBVd",
+                  "name": "foodBtn",
+                  "height": 48,
+                  "fill": "#FF6B9D",
+                  "cornerRadius": 24,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tPe1g",
+                      "name": "foodIcon",
+                      "content": "🍱",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vbtNT",
+                      "name": "foodText",
+                      "fill": "#FFFFFF",
+                      "content": "美食",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DRVeu",
+                  "name": "drinkBtn",
+                  "height": 48,
+                  "fill": "#E0E0E0",
+                  "cornerRadius": 24,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jBj19",
+                      "name": "drinkIcon",
+                      "content": "🧋",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tw9fY",
+                      "name": "drinkText",
+                      "fill": "#666666",
+                      "content": "饮料",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IltEr",
+              "name": "switchButtons",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "YWC8N",
+                  "name": "foodBtn",
+                  "height": 48,
+                  "fill": "#FF6B9D",
+                  "cornerRadius": 24,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "a9TKc",
+                      "name": "foodIcon",
+                      "content": "🍱",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EgyIH",
+                      "name": "foodText",
+                      "fill": "#FFFFFF",
+                      "content": "美食",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bxxdJ",
+                  "name": "drinkBtn",
+                  "height": 48,
+                  "fill": "#E0E0E0",
+                  "cornerRadius": 24,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "w0Y0N",
+                      "name": "drinkIcon",
+                      "content": "🧋",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "R3Dmu",
+                      "name": "drinkText",
+                      "fill": "#666666",
+                      "content": "饮料",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oZdtz",
+                  "name": "drinkBtn",
+                  "height": 48,
+                  "fill": "#E0E0E0",
+                  "cornerRadius": 24,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PVFuz",
+                      "name": "drinkIcon",
+                      "content": "🧋",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "4vwfN",
+                      "name": "drinkText",
+                      "fill": "#666666",
+                      "content": "饮料",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LtaNy",
+          "x": 80,
+          "y": 80,
+          "name": "decoration1",
+          "width": 120,
+          "height": 120,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773488977541.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 60
+        },
+        {
+          "type": "frame",
+          "id": "QeTme",
+          "x": 1260,
+          "y": 100,
+          "name": "decoration2",
+          "width": 100,
+          "height": 100,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773488991194.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 50
+        },
+        {
+          "type": "frame",
+          "id": "2QhCy",
+          "x": 100,
+          "y": 880,
+          "name": "decoration3",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489011082.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 55
+        },
+        {
+          "type": "frame",
+          "id": "DsyE4",
+          "x": 80,
+          "y": 80,
+          "name": "decoration1",
+          "width": 120,
+          "height": 120,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489041750.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 60
+        },
+        {
+          "type": "frame",
+          "id": "4CfaW",
+          "x": 1260,
+          "y": 100,
+          "name": "decoration2",
+          "width": 100,
+          "height": 100,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489062801.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 50
+        },
+        {
+          "type": "frame",
+          "id": "nWbbS",
+          "x": 100.09360344546656,
+          "y": 879.9065555860199,
+          "name": "decoration3",
+          "rotation": -0.09742780070861466,
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489078827.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 55
+        },
+        {
+          "type": "frame",
+          "id": "RHCgq",
+          "x": 1280,
+          "y": 900,
+          "name": "decoration4",
+          "width": 90,
+          "height": 90,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489093887.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 45
+        },
+        {
+          "type": "frame",
+          "id": "Dm7hw",
+          "x": 80,
+          "y": 80,
+          "name": "decoration1",
+          "width": 120,
+          "height": 120,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489107558.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 60
+        },
+        {
+          "type": "frame",
+          "id": "AKunD",
+          "x": 1260,
+          "y": 100,
+          "name": "decoration2",
+          "width": 100,
+          "height": 100,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489134532.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 50
+        },
+        {
+          "type": "frame",
+          "id": "SSxDI",
+          "x": 100,
+          "y": 880,
+          "name": "decoration3",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489149425.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 55
+        },
+        {
+          "type": "frame",
+          "id": "KZqYR",
+          "x": 1280,
+          "y": 900,
+          "name": "decoration4",
+          "width": 90,
+          "height": 90,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489173024.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 45
+        },
+        {
+          "type": "frame",
+          "id": "tJgsi",
+          "x": 80,
+          "y": 80,
+          "name": "decoration1",
+          "width": 120,
+          "height": 120,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489169661.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 60
+        },
+        {
+          "type": "frame",
+          "id": "ze8JK",
+          "x": 1260,
+          "y": 100,
+          "name": "decoration2",
+          "width": 100,
+          "height": 100,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489188401.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 50
+        },
+        {
+          "type": "frame",
+          "id": "ZnEQH",
+          "x": 100,
+          "y": 880,
+          "name": "decoration3",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489203300.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 55
+        },
+        {
+          "type": "frame",
+          "id": "UOlkG",
+          "x": 1280,
+          "y": 900,
+          "name": "decoration4",
+          "width": 90,
+          "height": 90,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489217707.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 45
+        },
+        {
+          "type": "frame",
+          "id": "Pw0Lo",
+          "x": 80,
+          "y": 80,
+          "name": "decoration1",
+          "width": 120,
+          "height": 120,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489257633.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 60
+        },
+        {
+          "type": "frame",
+          "id": "uqZjP",
+          "x": 1260,
+          "y": 100,
+          "name": "decoration2",
+          "width": 100,
+          "height": 100,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489285566.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 50
+        },
+        {
+          "type": "frame",
+          "id": "IWMWb",
+          "x": 100,
+          "y": 880,
+          "name": "decoration3",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489305287.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 55
+        },
+        {
+          "type": "frame",
+          "id": "Z6F3P",
+          "x": 1280,
+          "y": 900,
+          "name": "decoration4",
+          "width": 90,
+          "height": 90,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489321788.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 45
+        },
+        {
+          "type": "frame",
+          "id": "A7hC9",
+          "x": 0,
+          "y": 0,
+          "name": "navbar",
+          "width": 1440,
+          "height": 70,
+          "fill": "#FFFFFFDD",
+          "gap": 40,
+          "padding": [
+            15,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "pecYM",
+              "name": "logo",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "z9eDb",
+                  "name": "logoEmoji",
+                  "content": "🍜",
+                  "fontFamily": "Inter",
+                  "fontSize": 32,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "Srj1Q",
+                  "name": "logoText",
+                  "fill": "#FF6B9D",
+                  "content": "大学城美食",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kJkiz",
+              "name": "navLinks",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UAlXT",
+                  "name": "link1",
+                  "fill": "#666666",
+                  "content": "地图",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "EdPfi",
+                  "name": "link2",
+                  "fill": "#FF6B9D",
+                  "content": "转盘",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "d1NoZ",
+                  "name": "link3",
+                  "fill": "#666666",
+                  "content": "推荐",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "HVw9E",
+                  "name": "link4",
+                  "fill": "#666666",
+                  "content": "排行",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "vWf1y",
+          "x": 1260,
+          "y": 100,
+          "name": "decoration2",
+          "width": 100,
+          "height": 100,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489348135.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 50
+        },
+        {
+          "type": "frame",
+          "id": "8ux6a",
+          "x": 100,
+          "y": 880,
+          "name": "decoration3",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489367450.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 55
+        },
+        {
+          "type": "frame",
+          "id": "a7fof",
+          "x": 1280,
+          "y": 900,
+          "name": "decoration4",
+          "width": 90,
+          "height": 90,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489394915.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 45
+        },
+        {
+          "type": "frame",
+          "id": "26YZm",
+          "x": 1260,
+          "y": 100,
+          "name": "decoration2",
+          "width": 100,
+          "height": 100,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489420423.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 50
+        },
+        {
+          "type": "frame",
+          "id": "zGtxW",
+          "x": 100,
+          "y": 880,
+          "name": "decoration3",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489451584.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 55
+        },
+        {
+          "type": "frame",
+          "id": "O9vqN",
+          "x": 1280,
+          "y": 900,
+          "name": "decoration4",
+          "width": 90,
+          "height": 90,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489468192.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 45
+        },
+        {
+          "type": "frame",
+          "id": "vmIxm",
+          "x": 0,
+          "y": 0,
+          "name": "navbar",
+          "width": 1440,
+          "height": 70,
+          "fill": "#FFFFFFDD",
+          "gap": 40,
+          "padding": [
+            15,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "YZ6TL",
+              "name": "logo",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "stuZE",
+                  "name": "logoEmoji",
+                  "content": "🍜",
+                  "fontFamily": "Inter",
+                  "fontSize": 32,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "1Yx13",
+                  "name": "logoText",
+                  "fill": "#FF6B9D",
+                  "content": "大学城美食",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZQWcL",
+              "name": "navLinks",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "oI6Hl",
+                  "name": "link1",
+                  "fill": "#666666",
+                  "content": "地图",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "oH4m9",
+                  "name": "link2",
+                  "fill": "#FF6B9D",
+                  "content": "转盘",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "ki1WR",
+                  "name": "link3",
+                  "fill": "#666666",
+                  "content": "推荐",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "mskTl",
+                  "name": "link4",
+                  "fill": "#666666",
+                  "content": "排行",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Lj349",
+          "x": 100,
+          "y": 880,
+          "name": "decoration3",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489502595.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 55
+        },
+        {
+          "type": "frame",
+          "id": "pJUxw",
+          "x": 1280,
+          "y": 900,
+          "name": "decoration4",
+          "width": 90,
+          "height": 90,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489530741.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 45
+        },
+        {
+          "type": "frame",
+          "id": "kZurn",
+          "x": 0,
+          "y": 0,
+          "name": "navbar",
+          "width": 1440,
+          "height": 70,
+          "fill": "#FFFFFFDD",
+          "gap": 40,
+          "padding": [
+            15,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "pBcg4",
+              "name": "logo",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "piqsL",
+                  "name": "logoEmoji",
+                  "content": "🍜",
+                  "fontFamily": "Inter",
+                  "fontSize": 32,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "yPtJ8",
+                  "name": "logoText",
+                  "fill": "#FF6B9D",
+                  "content": "大学城美食",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "3FSRG",
+              "name": "navLinks",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CqcQO",
+                  "name": "link1",
+                  "fill": "#666666",
+                  "content": "地图",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "KFg0O",
+                  "name": "link2",
+                  "fill": "#FF6B9D",
+                  "content": "转盘",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "kndC2",
+                  "name": "link3",
+                  "fill": "#666666",
+                  "content": "推荐",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "wuUQg",
+                  "name": "link4",
+                  "fill": "#666666",
+                  "content": "排行",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bdo2p",
+          "x": 200,
+          "y": 150,
+          "name": "cloud1",
+          "width": 150,
+          "height": 80,
+          "fill": "#FFFFFF99",
+          "cornerRadius": 40
+        },
+        {
+          "type": "frame",
+          "id": "idlEg",
+          "x": 1100,
+          "y": 200,
+          "name": "cloud2",
+          "width": 120,
+          "height": 60,
+          "fill": "#FFFFFF99",
+          "cornerRadius": 30
+        },
+        {
+          "type": "frame",
+          "id": "wWPxM",
+          "x": 900,
+          "y": 120,
+          "name": "cloud3",
+          "width": 100,
+          "height": 50,
+          "fill": "#FFFFFF99",
+          "cornerRadius": 25
+        },
+        {
+          "type": "ellipse",
+          "id": "IqHj4",
+          "x": 1300,
+          "y": 50,
+          "name": "sun",
+          "fill": "#FFD93D",
+          "width": 80,
+          "height": 80
+        },
+        {
+          "type": "text",
+          "id": "74HjY",
+          "x": 350,
+          "y": 150,
+          "name": "star1",
+          "content": "⭐",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "QlvCz",
+          "x": 1050,
+          "y": 180,
+          "name": "star2",
+          "content": "✨",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "WRv4a",
+          "x": 380,
+          "y": 850,
+          "name": "star3",
+          "content": "💫",
+          "fontFamily": "Inter",
+          "fontSize": 30,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "0gtrw",
+          "x": 1020,
+          "y": 820,
+          "name": "star4",
+          "content": "⭐",
+          "fontFamily": "Inter",
+          "fontSize": 26,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "Jrsvr",
+          "x": 0,
+          "y": 980,
+          "name": "grass",
+          "width": 1440,
+          "height": 100,
+          "fill": "#90EE90",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "AlEBJ",
+              "x": 20,
+              "y": 30,
+              "name": "grassText",
+              "content": "🌱🌿🌱🌿🌱🌿🌱🌿🌱🌿🌱🌿🌱🌿🌱🌿🌱🌿🌱🌿",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "reJWN",
+          "x": 50,
+          "y": 700,
+          "name": "shop1",
+          "width": 140,
+          "height": 160,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489575609.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 12
+        },
+        {
+          "type": "frame",
+          "id": "hnzBz",
+          "x": 1260,
+          "y": 720,
+          "name": "shop2",
+          "width": 130,
+          "height": 150,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489597811.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 12
+        },
+        {
+          "type": "frame",
+          "id": "QFdQd",
+          "x": 250,
+          "y": 750,
+          "name": "tree1",
+          "width": 80,
+          "height": 120,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489611884.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 8
+        },
+        {
+          "type": "frame",
+          "id": "X7CVs",
+          "x": 1120,
+          "y": 760,
+          "name": "tree2",
+          "width": 70,
+          "height": 110,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773489628157.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 8
+        }
+      ]
+    }
+  ]
+}
